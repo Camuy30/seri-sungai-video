@@ -45,7 +45,7 @@ Use this reference to keep every episode in the same riverside world.
 ## Master video prompt
 
 ```text
-Cozy 2D cel-shaded anime cooking video, vertical 9:16, peaceful riverside in a lush green forest, crystal-clear teal stream flowing over smooth mossy stones, only a pair of gentle hands with plain orange sleeves visible, no face, slow satisfying cooking process, traditional woven bamboo basket, wooden bowl, wooden mortar, charcoal grill over glowing orange embers, fresh natural ingredients gathered from nature, detailed food textures, food changing color as it cooks, thin steam rising, soft natural daylight, warm appetizing colors, calm ASMR mood, wholesome slow-living atmosphere, smooth gentle motion, close-up shots, clean thin outlines, high detail, no text, no watermark
+Cozy 2D cel-shaded anime cooking video, vertical 9:16, peaceful riverside in a lush green forest, crystal-clear teal stream flowing over smooth mossy stones, only a pair of gentle hands with plain orange sleeves visible, no face, slow satisfying cooking process, traditional woven bamboo basket, wooden bowl, wooden mortar, charcoal grill over glowing orange embers, fresh natural ingredients gathered from nature, detailed food textures, food changing color as it cooks, thin steam rising, soft natural daylight, warm appetizing colors, calm ASMR mood, wholesome slow-living atmosphere, smooth gentle motion, close-up shots, clean thin outlines, high detail, no text, no watermark. Audio: new sound design matching each scene: river water, charcoal crackle, sizzling pan, do not copy reference audio, no music, no narration
 ```
 
 ## Master keyframe prompt
@@ -57,21 +57,21 @@ Cozy 2D cel-shaded anime cooking video, vertical 9:16, peaceful riverside in a l
 ## Negative prompt
 
 ```text
-photorealistic, 3D render, CGI, dark, horror, messy, blurry, deformed hands, extra fingers, face, text, watermark, logo, city, modern kitchen, plastic, neon colors, fast motion, shaky camera
+photorealistic, 3D render, CGI, dark, horror, messy, blurry, deformed hands, extra fingers, face, text, watermark, logo, city, modern kitchen, plastic, neon colors, fast motion, shaky camera, music, soundtrack, narration, dialogue, copied reference audio
 ```
 
 ## Audio rules
 
-- Default sound design uses river water, splashes, mortar sounds, knife on wood, charcoal sizzle, pan sizzle, and gentle serving sounds.
+- Every episode is no music and no narration by default. Music is added only when the user explicitly asks for music for that episode.
 
-- When the user asks for no music, keep music and narration out of the final cut and verify the claim before delivery.
+- Always write the audio instruction explicitly in the generation prompt, so the model creates a new sound design that matches each scene instead of copying the reference video audio, which otherwise stays out of sync with the new episode. Include this line in every video prompt, adjusting the listed sounds to the actual scenes: "new sound design matching each scene: river water, charcoal crackle, sizzling pan, do not copy reference audio, no music".
 
-- When the user allows music, keep it very soft and secondary to the river and cooking sounds.
+- Sound design uses river water, splashes, mortar sounds, knife on wood, charcoal sizzle, pan sizzle, and gentle serving sounds, timed to the action on screen.
 
 ## Reference handling
 
 - Use `assets/contact-sheet.jpg` as a quick visual style reference when a still reference is enough.
 
-- When the user provides a reference video longer than the generator limit, trim a copy to just under the limit and use the trimmed copy for generation.
+- When the user provides a reference video longer than the generator limit, trim a copy to just under the limit and use the trimmed copy for generation. The reference video is for visual style and motion only, never for its audio.
 
 - Keep the reference world stable even when the dish changes. Change the ingredient, hook, color peak, and fresh finish first.

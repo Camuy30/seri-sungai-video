@@ -7,7 +7,7 @@ Use these templates to write a 30 second episode script before generation.
 ```text
 Title:
 Dish or dishes:
-Audio choice:
+Audio: new sound design matching each scene, do not copy reference audio, no music, no narration
 Hook, 0 to 3 seconds:
 Gather:
 Clean:
@@ -49,7 +49,7 @@ QA risks:
 
 - Close with the mushroom egg pan and shrimp skewers side by side on a mossy rock.
 
-- Use river and cooking sounds only when the user asks for no music.
+- Audio for every template: new river and cooking sounds matching each scene, do not copy reference audio, no music, no narration.
 
 ## Episode pattern for corn and vegetable skewers
 
