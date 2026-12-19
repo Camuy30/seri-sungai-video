@@ -11,7 +11,7 @@ Animasi 2D lembut, sungai teal jernih berbatu lumut, hanya tangan berlengan oran
 - `references/episode-templates.md` pola naskah 5 episode
 - `assets/contact-sheet.jpg` contoh visual referensi gaya
 - `scripts/check_video.sh` cek durasi, resolusi, codec, ukuran video
-- `video-referensi/` video referensi udang bakar telur jamur
+- `video-referensi/` video referensi udang bakar telur jamur tanpa musik
 
 ## Cara pakai
-Simpan folder skill ini di `~/workspace/custom-skills/`, lalu minta Muse membuat episode baru dengan menyebut hidangan dan pilihan audionya.
+Simpan folder skill ini di `~/workspace/custom-skills/`, lalu minta Muse membuat episode baru dengan menyebut hidangannya. Audio wajib tanpa musik dan tanpa narasi, suara baru menyesuaikan tiap adegan, dan audio video referensi tidak boleh disalin karena hasilnya tidak sinkron dengan adegan baru.

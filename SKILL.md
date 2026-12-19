@@ -2,7 +2,7 @@
 
 ## Set the episode
 
-- Read the user request and name the dish, the hook, and the audio choice before generating anything.
+- Read the user request and name the dish and the hook before generating anything. Audio is fixed by default: no music, no narration, and never copy the reference video audio.
 
 - Keep one episode to one or two dishes so the 30 second rhythm stays calm.
 
@@ -42,7 +42,7 @@
 
 - Write the video prompt around hands, ingredients, tools, fire, water, and the final serving shot rather than around a character biography.
 
-- State the audio choice in the prompt and in the delivery note. Always write the audio instruction explicitly in the generation prompt so the model creates a new sound design that matches each scene instead of copying the reference video audio, which otherwise stays out of sync with the new episode. Include this line in every video prompt: "new sound design matching each scene: river water, charcoal crackle, sizzling pan, do not copy reference audio, no music". Adjust the listed sounds to the actual scenes, and use river and cooking sounds only when the user asks for no music.
+- Always write the audio instruction explicitly in the generation prompt so the model creates a new sound design that matches each scene instead of copying the reference video audio, which otherwise stays out of sync with the new episode. Include this line in every video prompt: "new sound design matching each scene: river water, charcoal crackle, sizzling pan, do not copy reference audio, no music". Adjust the listed sounds to the actual scenes. Music is added only when the user explicitly asks for music for that episode, and even then the reference audio is never copied.
 
 - Regenerate any clip that carries unwanted music, dialogue, text, faces, extra fingers, or a modern object.
 
@@ -54,7 +54,7 @@
 
 - Check that hands stay plausible, sleeves stay orange, tools stay traditional, and the river stays clear teal.
 
-- Check the audio claim before delivery. Say no music only when the final cut has river and cooking sounds without a melody or narration.
+- Check the audio before delivery. The final cut must have new river and cooking sounds that match the scenes, with no music and no narration, unless the user explicitly asked for music for that episode.
 
 - Report small visual flaws plainly when they remain, and name whether any scene is missing.
 
@@ -64,7 +64,7 @@
 
 - Write the full download address in the reply and state the expiry in the user timezone.
 
-- Save the episode script, keyframe, final file path, video ID, audio choice, and QA notes in the project notes before closing the task.
+- Save the episode script, keyframe, final file path, video ID, audio check, and QA notes in the project notes before closing the task.
 
 - Prepare cover text, caption options, hashtags, a pinned comment, and a Shorts title only outside the video frames.
 
