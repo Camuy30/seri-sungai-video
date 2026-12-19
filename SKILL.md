@@ -42,7 +42,7 @@
 
 - Write the video prompt around hands, ingredients, tools, fire, water, and the final serving shot rather than around a character biography.
 
-- State the audio choice in the prompt and in the delivery note. Use river and cooking sounds only when the user asks for no music.
+- State the audio choice in the prompt and in the delivery note. Always write the audio instruction explicitly in the generation prompt so the model creates a new sound design that matches each scene instead of copying the reference video audio, which otherwise stays out of sync with the new episode. Include this line in every video prompt: "new sound design matching each scene: river water, charcoal crackle, sizzling pan, do not copy reference audio, no music". Adjust the listed sounds to the actual scenes, and use river and cooking sounds only when the user asks for no music.
 
 - Regenerate any clip that carries unwanted music, dialogue, text, faces, extra fingers, or a modern object.
 
